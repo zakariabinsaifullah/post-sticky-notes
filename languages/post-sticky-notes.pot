@@ -1,0 +1,92 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Post Sticky Notes\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-10 13:11+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.1; wp-6.9; php-8.2.27\n"
+"X-Domain: post-sticky-notes"
+
+#: includes/class-columns.php:44
+msgid "Add Notes"
+msgstr ""
+
+#: includes/class-admin.php:40
+msgid "Enable Notes On"
+msgstr ""
+
+#. Author of the plugin
+msgid "gkits"
+msgstr ""
+
+#: includes/class-dashboard.php:23
+msgid "My Pending Tasks (Sticky Notes)"
+msgstr ""
+
+#: includes/class-dashboard.php:92
+msgid "Next Task"
+msgstr ""
+
+#: includes/class-columns.php:101
+msgid "No notes found."
+msgstr ""
+
+#: includes/class-columns.php:85
+msgid "No tasks found."
+msgstr ""
+
+#: includes/class-columns.php:26 includes/class-columns.php:90
+msgid "Notes"
+msgstr ""
+
+#: includes/class-dashboard.php:92
+msgid "Pending"
+msgstr ""
+
+#: includes/class-dashboard.php:92
+msgid "Post"
+msgstr ""
+
+#. Name of the plugin
+#: includes/class-admin.php:19
+msgid "Post Sticky Notes"
+msgstr ""
+
+#: includes/class-admin.php:18 includes/class-admin.php:113
+msgid "Post Sticky Notes Settings"
+msgstr ""
+
+#: includes/class-columns.php:41
+msgid "See Notes"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"specific sidebar panel for Tasks and Notes on posts and pages with admin "
+"management."
+msgstr ""
+
+#: includes/class-columns.php:74
+msgid "Tasks"
+msgstr ""
+
+#: includes/class-dashboard.php:101
+msgid "View"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "Who can manage Notes"
+msgstr ""
+
+#: includes/class-dashboard.php:86
+msgid "🎉 No pending tasks found. Great job!"
+msgstr ""

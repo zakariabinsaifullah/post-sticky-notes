@@ -1,0 +1,192 @@
+.psmn-sidebar-content {
+    padding: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.psmn-tab-nav {
+    display: flex;
+    border-bottom: 2px solid #f0f0f0;
+    margin-bottom: 20px;
+}
+
+.psmn-tab-btn {
+    flex: 1;
+    border: none;
+    background: none;
+    padding: 10px 0;
+    cursor: pointer;
+    font-weight: 600;
+    color: #888;
+    transition: all 0.2s ease;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+}
+
+.psmn-tab-btn.active {
+    color: #2271b1;
+    border-bottom-color: #2271b1;
+}
+
+.psmn-tab-btn:hover {
+    color: #333;
+}
+
+/* Tasks Styles */
+.psmn-input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.psmn-input-field {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.psmn-input-field:focus {
+    border-color: #2271b1;
+    outline: 2px solid rgba(34, 113, 177, 0.2);
+}
+
+.psmn-add-btn {
+    padding: 0 12px;
+    background: #2271b1;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.psmn-add-btn:hover {
+    background: #135e96;
+}
+
+.psmn-tasks-list {
+    max-height: 400px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.psmn-task-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+    transition: background 0.1s;
+}
+
+.psmn-task-item:last-child {
+    border-bottom: none;
+}
+
+.psmn-task-item:hover {
+    background: #f8fbff;
+}
+
+.psmn-task-checkbox {
+    margin-right: 12px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: #2271b1;
+}
+
+.psmn-task-text {
+    flex: 1;
+    font-size: 14px;
+    color: #333;
+}
+
+.psmn-task-item.completed .psmn-task-text {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.psmn-delete-task {
+    background: none;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+    padding: 4px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.psmn-task-item:hover .psmn-delete-task {
+    opacity: 1;
+}
+
+.psmn-delete-task:hover {
+    color: #d63638;
+}
+
+/* Notes Styles */
+.psmn-note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+    background: #fdfdfd;
+    padding: 16px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.psmn-textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.psmn-notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.psmn-note-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.psmn-note-header {
+    padding: 12px 16px;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    color: #333;
+    transition: background 0.2s;
+}
+
+.psmn-note-header:hover {
+    background: #f8f8f8;
+}
+
+.psmn-note-header .dashicons {
+    color: #aaa;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.psmn-note-body {
+    padding: 16px;
+    border-top: 1px solid #eee;
+    background: #fcfcfc;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #555;
+}
